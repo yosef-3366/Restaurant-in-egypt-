@@ -1,0 +1,28 @@
+.background{
+    background-image: url(elmenus-resturant.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    color: white;
+}
+.display{
+    display: inline-block;
+    color: black;
+}
+.logo{
+    width: 50px;
+    height: 50px;
+}
+.box{
+    width: 300px;
+    height: 30px;
+}
+.color1{
+    color: red;
+    font-weight: bold;
+}
+.dd{
+    display: inline-block;
+}
+.color2{
+    color: grey;
+}
